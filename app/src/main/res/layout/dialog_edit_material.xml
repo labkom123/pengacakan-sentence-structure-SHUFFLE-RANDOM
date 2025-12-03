@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/etIntroduction"
+        android:hint="Edit Introduction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minLines="3" />
+
+    <EditText
+        android:id="@+id/etExamples"
+        android:hint="Edit Examples"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minLines="3"
+        android:layout_marginTop="12dp" />
+</LinearLayout>

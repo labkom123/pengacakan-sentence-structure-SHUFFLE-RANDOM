@@ -1,0 +1,939 @@
+{
+  "all_scores": {
+    "-OShjJPyqlEZIc5uVKc7": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 73,
+      "timestamp": "2025-06-14 16:20:09",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "-OShwxeSlnI4XHjjs7Re": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 87,
+      "timestamp": "2025-06-14 17:19:46",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "-OSiM1c9du_-__xaLPhu": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 80,
+      "timestamp": "2025-06-14 19:13:42",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "-OSjH7IbFr35TGQ_34xk": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 80,
+      "timestamp": "2025-06-14 23:31:52",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "-OSlSeSOsfz3mSEbk1md": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 87,
+      "timestamp": "2025-06-15 09:41:30",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "-OTRAvXK5ggXFW_dagmG": {
+      "kelas": "Kelas 7K",
+      "name": "Dika Ramadhan",
+      "score": 13,
+      "timestamp": "2025-06-23 16:47:40",
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "materi": ""
+  },
+  "quiz_questions": {
+    "-OS9ePNsUzp-NNwwLmk5": {
+      "words": [
+        "she",
+        "eats",
+        "an",
+        "anggur"
+      ]
+    }
+  },
+  "sentence_structure_questions": {
+    "-OSPoMopoemk6brVSXog": {
+      "words": [
+        "She",
+        "eats",
+        "an",
+        "Apple"
+      ]
+    },
+    "-OSPpJ7OE6Tr5FWE1g_O": {
+      "words": [
+        "I",
+        "am",
+        "play",
+        "football"
+      ]
+    },
+    "-OSPpOPDqHmxMSe4HT6p": {
+      "words": [
+        "We",
+        "visit",
+        "our",
+        "grandma"
+      ]
+    },
+    "-OSPpaMOqw2COauJYfgv": {
+      "words": [
+        "I",
+        "clean",
+        "my",
+        "room"
+      ]
+    },
+    "-OSPpdxdD9fT6IbYNFkg": {
+      "words": [
+        "I",
+        "read",
+        "books",
+        "every",
+        "night"
+      ]
+    },
+    "-OSPpmSaThts9u9P-O2b": {
+      "words": [
+        "She",
+        "write",
+        "poems",
+        "at",
+        "school"
+      ]
+    },
+    "-OSPpsH4sXtV5lRiEqpa": {
+      "words": [
+        "We",
+        "take",
+        "a",
+        "picture",
+        "at",
+        "sunset"
+      ]
+    },
+    "-OSPpx7o3Ky-a10aol1q": {
+      "words": [
+        "They",
+        "eat",
+        "lunch",
+        "at",
+        "noon"
+      ]
+    },
+    "-OSPq1Y2UX5Fs3Rugs6g": {
+      "words": [
+        "She",
+        "studies",
+        "English",
+        "in",
+        "the",
+        "library"
+      ]
+    },
+    "-OSPqCJIG7PfnMEi-WHr": {
+      "words": [
+        "We",
+        "play",
+        "badminton",
+        "in",
+        "the",
+        "yard"
+      ]
+    },
+    "-OSPqHIfFw2Ao_QAaFKr": {
+      "words": [
+        "He",
+        "cooks",
+        "dinner",
+        "for",
+        "the",
+        "family"
+      ]
+    },
+    "-OSPqQ0sdjNaoMKkCBgP": {
+      "words": [
+        "The",
+        "cat",
+        "sleeps",
+        "near",
+        "the",
+        "window"
+      ]
+    },
+    "-OSPqVOzI6frItBHbere": {
+      "words": [
+        "We",
+        "travel",
+        "to",
+        "Bali",
+        "every",
+        "summer"
+      ]
+    },
+    "-OSPqaDE6TP-wNnA7yaY": {
+      "words": [
+        "You",
+        "bring",
+        "snack",
+        "to",
+        "the",
+        "party"
+      ]
+    },
+    "-OSPqlhKHVbzKnSb-cdq": {
+      "words": [
+        "I",
+        "listen",
+        "to",
+        "music",
+        "in",
+        "the",
+        "morning"
+      ]
+    },
+    "-OSPqqUf-Tky-iDSf7gq": {
+      "words": [
+        "She",
+        "paints",
+        "beautiful",
+        "pictures",
+        "at",
+        "home"
+      ]
+    },
+    "-OSPqwHrTT_oGMoH4O-e": {
+      "words": [
+        "We",
+        "always",
+        "study",
+        "together",
+        "after",
+        "school"
+      ]
+    },
+    "-OSPrNgbnxL8T0O9lHUA": {
+      "words": [
+        "She",
+        "calls",
+        "her",
+        "mom",
+        "every",
+        "night"
+      ]
+    },
+    "-OSPrRvGrttcUD_WteMi": {
+      "words": [
+        "She",
+        "play",
+        "the",
+        "piano"
+      ]
+    },
+    "-OSPrWJZfhiSCIJ8L4kG": {
+      "words": [
+        "You",
+        "watch",
+        "that",
+        "movie"
+      ]
+    },
+    "-OSPrlgsQy-y8QII1c3K": {
+      "words": [
+        "The",
+        "Birds",
+        "sing",
+        "every",
+        "morning"
+      ]
+    },
+    "-OSPrv-0e884EtJPpjpE": {
+      "words": [
+        "She",
+        "paints",
+        "with",
+        "watercolor"
+      ]
+    },
+    "-OSPs0GSVeTFvaw4UjGy": {
+      "words": [
+        "I",
+        "eat",
+        "fried",
+        "chicken"
+      ]
+    },
+    "-OSPs7_Hn2_g7IldXzme": {
+      "words": [
+        "You",
+        "fix",
+        "your",
+        "broken",
+        "bike"
+      ]
+    },
+    "-OSPsAy-gL4yQw2yby26": {
+      "words": [
+        "The",
+        "dog",
+        "chases",
+        "a",
+        "cat"
+      ]
+    },
+    "-OSPsGmLN5BE3ch_9eFs": {
+      "words": [
+        "She",
+        "bakes",
+        "cookies",
+        "every",
+        "Sunday"
+      ]
+    },
+    "-OSPsLgPIIaCL_iNsU4x": {
+      "words": [
+        "You",
+        "ride",
+        "your",
+        "bike",
+        "to",
+        "school"
+      ]
+    },
+    "-OSPsRycNvChczGJ8mkl": {
+      "words": [
+        "I",
+        "write",
+        "emails",
+        "on",
+        "my",
+        "laptop"
+      ]
+    },
+    "-OSPsW0nAQSimAwxsyDM": {
+      "words": [
+        "They",
+        "go",
+        "jogging",
+        "at",
+        "the",
+        "park"
+      ]
+    },
+    "-OSPtVv5bYJYtuztahI6": {
+      "words": [
+        "He",
+        "buys",
+        "fruit",
+        "at",
+        "market"
+      ]
+    },
+    "-OSPtcxYR71NuMgbLQbk": {
+      "words": [
+        "She",
+        "sends",
+        "letter",
+        "every",
+        "week"
+      ]
+    },
+    "-OSPtj6uSGw3cUHpozog": {
+      "words": [
+        "Bird",
+        "fly",
+        "every",
+        "day"
+      ]
+    },
+    "-OSPtw6xK_pswyGZrKSM": {
+      "words": [
+        "I",
+        "hear",
+        "your",
+        "voice"
+      ]
+    },
+    "-OSPu-IBz77ZA3iw4MYB": {
+      "words": [
+        "He",
+        "wears",
+        "a",
+        "jacket"
+      ]
+    },
+    "-OSPu2hkGVIGQ6vBiYFV": {
+      "words": [
+        "They",
+        "build",
+        "a",
+        "house"
+      ]
+    },
+    "-OSPu4W8RL4twgFNqp-j": {
+      "words": [
+        "We",
+        "open",
+        "the",
+        "door"
+      ]
+    },
+    "-OSPu8EGu82LDRopwEz1": {
+      "words": [
+        "She",
+        "drink",
+        "green",
+        "tea"
+      ]
+    },
+    "-OSPuJaHtL4K6Valvano": {
+      "words": [
+        "I",
+        "love",
+        "this",
+        "book"
+      ]
+    },
+    "-OSPuRzPjFimHxV_lKvb": {
+      "words": [
+        "They",
+        "play",
+        "music",
+        "for",
+        "fun"
+      ]
+    },
+    "-OSPu_tdqgdnRpUt0r_c": {
+      "words": [
+        "The",
+        "boys",
+        "kicks",
+        "the",
+        "ball"
+      ]
+    },
+    "-OSPuex9JtQzmho48I4e": {
+      "words": [
+        "I",
+        "read",
+        "comics",
+        "in",
+        "my",
+        "room"
+      ]
+    },
+    "-OSPv0E7W_-b91PYNDCL": {
+      "words": [
+        "You",
+        "bring",
+        "your",
+        "bag"
+      ]
+    },
+    "-OSPv60VG0ap3vlcYqVF": {
+      "words": [
+        "I",
+        "eat",
+        "rice",
+        "daily"
+      ]
+    },
+    "-OSPv8kZTvQmfqTa-7MR": {
+      "words": [
+        "We",
+        "play",
+        "soccer",
+        "outside"
+      ]
+    },
+    "-OSPvDQdOfCn8unY3So7": {
+      "words": [
+        "He",
+        "drives",
+        "a",
+        "car"
+      ]
+    },
+    "-OSPvJ5DRZnnNVu1DEz_": {
+      "words": [
+        "She",
+        "call",
+        "her",
+        "friend"
+      ]
+    },
+    "-OSPvN1PhECTltLw1fF9": {
+      "words": [
+        "We",
+        "cook",
+        "dinner",
+        "tonight"
+      ]
+    },
+    "-OSPvbMubxfcjE3Prhai": {
+      "words": [
+        "They",
+        "bake",
+        "cakes",
+        "often"
+      ]
+    },
+    "-OSPzy3L3_FZtsmy-6H8": {
+      "words": [
+        "I",
+        "drink",
+        "water",
+        "now"
+      ]
+    },
+    "-OSQ-DM0iiNvRql8aqvC": {
+      "words": [
+        "She",
+        "paints",
+        "Walls",
+        "green"
+      ]
+    }
+  },
+  "users": {
+    "42Z8Swfl8eOs1IyAxSU15NmYD6r2": {
+      "email": "Iyan.Ahmad.Suryaman@gmail.com",
+      "name": "Iyan Ahmad Suryaman",
+      "role": "admin",
+      "score_history": {
+        "-OSPc403TXPTOEsEM22c": {
+          "score": 0,
+          "timestamp": "2025-06-10 23:15:44"
+        },
+        "-OSPm7EfH6Lb9oBNmTIQ": {
+          "score": 0,
+          "timestamp": "2025-06-10 23:59:38"
+        }
+      },
+      "uid": "42Z8Swfl8eOs1IyAxSU15NmYD6r2"
+    },
+    "6aOVKXXHzifinmiT1hZmo27x9E12": {
+      "email": "iyan@teacher.com",
+      "name": "Iyan Ahmad Suryaman"
+    },
+    "6t601tfeIjW1bnfSWap6Ap8wAP33": {
+      "email": "astriani06112002@gmail.com",
+      "name": "Astriani",
+      "role": "admin"
+    },
+    "F2pg5kHCp2ZuTJY08i8nuHKXmj52": {
+      "email": "astriani06@gmail.com",
+      "kelas": "Kelas 7A",
+      "level": "Level 1",
+      "name": "Astriani",
+      "role": "student",
+      "score_history": {
+        "-OSCMg902wxZy_dnUnAG": {
+          "score": 6,
+          "timestamp": "2025-06-08 09:29:08"
+        },
+        "2025-05-27 14:44:37": {
+          "score": 73,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-27 14:44:38": {
+          "score": 73,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:40:32": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:44:18": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:44:19": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:44:20": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:49:02": {
+          "score": 13,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 10:49:03": {
+          "score": 13,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 11:06:54": {
+          "score": 60,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 11:06:55": {
+          "score": 60,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-28 11:06:56": {
+          "score": 60,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-04 16:03:36": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-04 16:03:37": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-04 16:31:31": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-04 16:31:32": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-04 16:32:05": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-08 09:29:08": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-08 09:35:38": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-08 09:38:49": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 11:05:02": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        }
+      }
+    },
+    "FI8Rq7qJTWg06CkKXLv4roauWkD2": {
+      "email": "tria99480@gmail.com",
+      "kelas": "Kelas 8A",
+      "level": "Level 1",
+      "name": "Tria Astriani",
+      "role": "student"
+    },
+    "FVriNen8ToRGTOeDFdzptFJUGFy1": {
+      "profile": {
+        "email": "astriani06112002@gmail.com",
+        "name": "Anonymous",
+        "score": 20,
+        "url": "https://example.com/sentence-quiz"
+      },
+      "role": "siswa",
+      "score_history": {
+        "2025-05-20 01:12:47": {
+          "score": 20,
+          "url": "https://example.com/sentence-quiz"
+        }
+      }
+    },
+    "GTThcZ7U64UKrwMjXeq9ORJ9lqJ2": {
+      "email": "iyan.ahmad.suryaman@gmail.com",
+      "name": "Iyan Ahmad Suryaman",
+      "role": "admin",
+      "uid": "GTThcZ7U64UKrwMjXeq9ORJ9lqJ2"
+    },
+    "I05o8C3ZccaXx0Q8Jb2M1PZePTk1": "",
+    "LM84gBSupIR6eD1vKImYjYy36rz2": {
+      "email": "astriani06112002@gmail.com",
+      "kelas": "Kelas 8A",
+      "level": "Level 1",
+      "name": "Astriani",
+      "profile": {
+        "email": "astriani06112002@gmail.com",
+        "name": "Anonymous",
+        "role": "https://example.com/sentence-quiz",
+        "score": 93,
+        "url": ""
+      },
+      "role": "student",
+      "score_history": {
+        "2025-05-20 08:53:20": {
+          "score": 66,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-20 09:43:56": {
+          "score": 80,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-20 16:01:31": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-20 17:51:20": {
+          "score": 13,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-20 17:52:19": {
+          "score": 20,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-21 15:06:00": {
+          "score": 66,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-22 20:58:40": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-22 22:50:13": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 10:55:11": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 11:08:15": {
+          "score": 93,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 11:16:46": {
+          "score": 13,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 11:50:13": {
+          "score": 86,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 12:11:39": {
+          "score": 100,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 12:11:40": {
+          "score": 100,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:03:36": {
+          "score": 80,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:03:37": {
+          "score": 80,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:39:50": {
+          "score": 86,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:39:51": {
+          "score": 86,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:53:37": {
+          "score": 93,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 13:53:38": {
+          "score": 93,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 14:08:24": {
+          "score": 93,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 14:08:25": {
+          "score": 93,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 20:04:34": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 21:58:46": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 22:51:10": {
+          "score": 40,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-23 22:51:11": {
+          "score": 40,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-24 08:37:10": {
+          "score": 80,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-24 08:37:11": {
+          "score": 80,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-25 10:59:02": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-25 11:03:06": {
+          "score": 73,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-25 11:03:07": {
+          "score": 73,
+          "url": "https://example.com/sentence-quiz"
+        }
+      }
+    },
+    "NmdUK7NnLDcJGBnxXWf7tfn5vL53": {
+      "profile": {
+        "email": "iyan@teacher.com",
+        "name": "Anonymous",
+        "score": 6,
+        "url": "https://example.com/sentence-quiz"
+      },
+      "score_history": {
+        "2025-05-20 01:13:43": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-05-20 01:14:05": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        }
+      }
+    },
+    "SKJCjA9xnwMcE09g6wcTaTeh8303": {
+      "email": "putri@gmail.com",
+      "kelas": "Kelas 7C",
+      "level": "Level 1",
+      "name": "Ermalia Putri",
+      "role": "student"
+    },
+    "VD7j4BjTIyNMgOYcdRkit3bSkqA2": {
+      "email": "Dika@gmail.com",
+      "kelas": "Kelas 7K",
+      "level": "Level 1",
+      "name": "Dika Ramadhan",
+      "role": "student",
+      "score_history": {
+        "-OSP5cymmbOQQ0nROk33": {
+          "score": 0,
+          "timestamp": "2025-06-10 20:49:38"
+        },
+        "-OSPTRkbQWFBHzPaMk5U": {
+          "score": 0,
+          "timestamp": "2025-06-10 22:33:40"
+        },
+        "-OSPTSmT11ZCHx0FiXbv": {
+          "score": 0,
+          "timestamp": "2025-06-10 22:33:44"
+        },
+        "-OSPTkkM560A286LI_0K": {
+          "score": 0,
+          "timestamp": "2025-06-10 22:35:02"
+        },
+        "-OSPTnDqoaWuYeAJQlM2": {
+          "score": 1,
+          "timestamp": "2025-06-10 22:35:12"
+        },
+        "-OSPbl4pcLLnJQi71Exj": {
+          "score": 0,
+          "timestamp": "2025-06-10 23:14:22"
+        },
+        "-OSPjwj9DO0H2TT-mE5g": {
+          "score": 0,
+          "timestamp": "2025-06-10 23:50:07"
+        },
+        "-OSQGrgIhQyrzFtth_-5": {
+          "score": 6,
+          "timestamp": "2025-06-11 02:18:19"
+        },
+        "-OSR6vAlUC8mbbTR8WpG": {
+          "score": 7,
+          "timestamp": "2025-06-11 06:14:30"
+        },
+        "-OSTsVlXnWzfXMsgmGmU": {
+          "score": 12,
+          "timestamp": "2025-06-11 19:06:02"
+        },
+        "-OSTsyGKpePBkN1iTgBw": {
+          "score": 1,
+          "timestamp": "2025-06-11 19:08:02"
+        },
+        "-OSUfMFgDaHLknTn4qY2": {
+          "score": 20,
+          "timestamp": "2025-06-11 22:48:12"
+        },
+        "2025-06-10 20:49:38": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 22:33:40": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 22:33:44": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 22:35:02": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 22:35:12": {
+          "score": 1,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 22:35:21": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 23:14:22": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-10 23:50:07": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 02:18:19": {
+          "score": 6,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 06:14:30": {
+          "score": 7,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 19:06:02": {
+          "score": 12,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 19:06:51": {
+          "score": 0,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 19:08:03": {
+          "score": 1,
+          "url": "https://example.com/sentence-quiz"
+        },
+        "2025-06-11 22:48:12": {
+          "score": 20,
+          "url": "https://example.com/sentence-quiz"
+        }
+      },
+      "uid": "VD7j4BjTIyNMgOYcdRkit3bSkqA2"
+    },
+    "gNojW5l6bqMjvSsrHSHG9G9huIH2": {
+      "email": "astriani06112002@gmail.com",
+      "name": "Astriani",
+      "role": "admin"
+    },
+    "pFQcgy6IA4hGjbzE4o6ab0VwgTg1": {
+      "email": "iyan@gmail.com",
+      "name": "Iyan Ahmad Suryaman",
+      "role": "admin"
+    }
+  }
+}

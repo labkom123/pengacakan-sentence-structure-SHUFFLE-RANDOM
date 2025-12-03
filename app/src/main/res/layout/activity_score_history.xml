@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_update1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Baris atas: tombol back + spacer + logo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="8dp">
+
+        <!-- Tombol Back -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_back"
+            android:contentDescription="Kembali"
+            android:onClick="onBackClicked"
+            android:background="@null"
+            android:padding="8dp" />
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Logo FKOM -->
+        <ImageView
+            android:id="@+id/logoFkom"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:padding="4dp"
+            android:contentDescription="Logo FKOM"
+            android:src="@drawable/logo_fkom"
+            android:scaleType="centerInside" />
+
+        <!-- Logo SMP -->
+        <ImageView
+            android:id="@+id/logoSmp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="4dp"
+            android:contentDescription="Logo SMP"
+            android:src="@drawable/logo_smp1"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+
+    <!-- Divider garis bawah -->
+    <View
+        android:id="@+id/dividerLine"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="8dp"
+        android:background="#DDDDDD" />
+
+    <!-- Judul Riwayat Skor -->
+    <TextView
+        android:id="@+id/tvScoreHistoryTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/score_history_title"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- Spacer agar tabel lebih ke bawah -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="24dp" />
+
+    <!-- Daftar Skor -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewScores"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        android:contentDescription="@string/score_history_list_desc" />
+
+</LinearLayout>

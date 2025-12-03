@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "891230459695",
+    "project_id": "sentencestructure123",
+    "storage_bucket": "sentencestructure123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891230459695:android:84f1d93bf05fed51f9f3da",
+        "android_client_info": {
+          "package_name": "com.example.sentencestructure"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoYKEd1F6ZEGtQsvMj5b2flXBHNiJY7yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891230459695:android:898d068ca643e5dbf9f3da",
+        "android_client_info": {
+          "package_name": "om.example.sentencestructure"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoYKEd1F6ZEGtQsvMj5b2flXBHNiJY7yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

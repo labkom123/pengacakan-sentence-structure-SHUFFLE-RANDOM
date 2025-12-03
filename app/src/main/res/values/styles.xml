@@ -1,0 +1,46 @@
+<resources>
+
+    <!-- Gaya untuk judul utama -->
+    <style name="MainTitleStyle">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">#FFFFFF</item> <!-- Ubah ke putih -->
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Gaya untuk subjudul -->
+    <style name="SubTitleStyle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">#DDDDDD</item> <!-- Lebih terang dari sebelumnya -->
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Gaya untuk tombol -->
+    <style name="MainButtonStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:backgroundTint">#2980B9</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:background">@drawable/rounded_button</item>
+    </style>
+
+    <style name="DashboardButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:backgroundTint">#556B2F</item> <!-- hijau gelap -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textAllCaps">false</item>
+
+    </style>
+
+
+
+</resources>

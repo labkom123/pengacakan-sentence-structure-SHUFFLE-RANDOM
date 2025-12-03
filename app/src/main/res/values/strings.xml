@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">Sentence Structure Quiz</string>
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="login_button_desc">Login ke aplikasi</string>
+    <string name="register_text">Belum punya akun? Daftar di sini</string>
+
+    <string name="register">REGISTER</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Kata Sandi</string>
+    <string name="confirm_password_hint">Konfirmasi Kata Sandi</string>
+    <string name="full_name_hint">Nama Lengkap</string>
+
+
+    <!-- Form Labels -->
+    <string name="register_title">REGISTER STUDENT</string>
+    <string name="name_hint">Nama Lengkap</string>
+    <string name="register_button">REGISTER</string>
+
+    <!-- Spinner Kelas -->
+    <string-array name="class_options">
+        <item>Pilih Kelas</item>
+        <item>Kelas 7A</item>
+        <item>Kelas 7B</item>
+        <item>Kelas 7C</item>
+        <item>Kelas 7D</item>
+        <item>Kelas 7E</item>
+        <item>Kelas 7F</item>
+        <item>Kelas 7G</item>
+        <item>Kelas 7H</item>
+        <item>Kelas 7I</item>
+        <item>Kelas 7J</item>
+        <item>Kelas 7K</item>
+    </string-array>
+
+    <string name="kelola_data_siswa">KELOLA DATA SISWA</string>
+    <string name="nama_siswa">NAMA SISWA</string>
+    <string name="quiz_id">Quiz ID</string>
+    <string name="nilai">Nilai</string>
+    <string name="tambah">ADD</string>
+    <string name="update">UPDATE</string>
+    <string name="hapus">DELETE</string>
+    <string name="daftar_nilai">DAFTAR NILAI :</string>
+    <string name="recycler_view_desc">Daftar nilai siswa</string>
+
+
+    <string name="label_name">Nama Siswa</string>
+    <string name="label_class">Kelas: X</string>
+    <string name="label_score">Score: 100</string>
+    <string name="label_timestamp">Timestamp</string>
+
+
+    <string name="title_text">🧠 Sentence Structure - SVOC</string>
+    <string name="play_explanation">🔊 Play Explanation</string>
+    <string name="explanation_text">
+        Understanding sentence structure helps you form clear and grammatically correct sentences in English.\n\n
+        The basic sentence pattern commonly follows the SVOC order:\n\n
+        🔹 S = Subject → the doer of the action\n
+        🔹 V = Verb → the action or state\n
+        🔹 O = Object → the receiver of the action\n
+        🔹 C = Complement → additional info that completes the meaning
+    </string>
+
+
+    <!-- Toasts & Errors -->
+    <string name="fill_all_fields">Semua field wajib diisi</string>
+    <string name="password_mismatch">Password tidak cocok</string>
+    <string name="password_too_short">Password minimal 6 karakter</string>
+    <string name="registration_success">Registrasi siswa berhasil</string>
+    <string name="registration_failed">Registrasi gagal</string>
+    <string name="data_save_failed">Gagal menyimpan data</string>
+
+    <string name="main_title">SENTENCE STRUCTURE</string>
+    <string name="learn_to_build">Learn to Build Sentence</string>
+    <string name="btn_study">STUDY MATERIAL</string>
+    <string name="btn_manage_study">KELOLA STUDY</string>
+    <string name="btn_quiz">QUIZ</string>
+    <string name="btn_manage">KELOLA QUIZ</string>
+    <string name="btn_score_history">SCORE HISTORY</string>
+    <string name="btn_profile">PROFILE</string>
+    <string name="btn_about">ABOUT</string>
+    <string name="btn_user">USER</string>
+    <string name="back">Back</string>
+
+    <string name="back_desc">Go back</string>
+    <string name="info_desc">Show info</string>
+    <string name="level_textt">1/15</string>
+    <string name="default_timer">00:30</string>
+    <string name="reset_text">Reset</string>
+    <string name="next_text">NEXT</string>
+    <string name="skip_text">I Don’t Know</string>
+    <string name="info_button_desc">Info</string>
+
+
+    <string name="your_score">Your Score :</string>
+    <string name="try_again">Try Again</string>
+    <string name="view_score_history">Score History</string>
+
+    <string name="back_button_desc">Kembali</string>
+    <string name="profile_title">Profile</string>
+    <string name="email_label">Email</string>
+    <string name="name_label">Nama</string>
+    <string name="change_password">Change Password</string>
+    <string name="logout">Logout</string>
+
+    <string name="name_placeholder">Name: -</string>
+    <string name="email_placeholder">Email: -</string>
+    <string name="score_placeholder">Score: 0</string>
+
+    <string name="hint_old_password">Password Lama</string>
+    <string name="hint_new_password">Password Baru</string>
+    <string name="hint_confirm_password">Konfirmasi Password Baru</string>
+    <string name="submit">Submit</string>
+
+    <string name="score_history_title">Score History</string>
+    <string name="score_history_list_desc">List of score history</string>
+
+    <string name="profile_image">Foto Profil</string>
+    <string name="nim">20210810040</string>
+    <string name="nama">ASTRIANI</string>
+    <string name="kelas">TINFC-2021-01</string>
+    <string name="prodi">Program Studi Teknik Informatika&#10;Fakultas Ilmu Komputer&#10;Universitas Kuningan</string>
+    <string name="tahun">2025</string>
+
+
+    <string name="btn_hapus">Delete</string>
+    <string name="daftar_siswa">Daftar Siswa:</string>
+    <string name="level_text"> %1$d dari %2$d</string>
+
+    <string name="timer_format">00:%1$02d</string>
+
+    <string name="user_profile">User Profile</string>
+
+    <string name="button_back">Kembali</string>
+    <string name="button_add">Tambah</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_delete">Hapus</string>
+    <string name="button_play_explanation">🔊 Play Explanation</string>
+    <string name="examples_placeholder">Contoh kalimat akan ditampilkan di sini.</string>
+    <string name="explanation_placeholder">Penjelasan materi akan ditampilkan di sini.</string>
+    <string name="button_play_examples">🔊 Play Examples</string>
+    <string name="title_study">Belajar Struktur Kalimat SVOC</string>
+    <string name="label_explanation">Penjelasan akan ditampilkan di sini</string>
+    <string name="label_examples">Contoh akan ditampilkan di sini</string>
+
+    <string name="dialog_edit_title">Edit Materi</string>
+    <string name="hint_explanation">Masukkan penjelasan</string>
+    <string name="hint_examples">Masukkan contoh kalimat</string>
+
+    <string name="confirm_delete_title">Konfirmasi Hapus</string>
+    <string name="confirm_delete_message">Apakah Anda yakin ingin menghapus materi ini?</string>
+
+    <string name="add_material">ADD</string>
+    <string name="update_material">UPDATE</string>
+    <string name="delete_material">DELETE</string>
+    <string name="play_example">Putar Contoh</string>
+    <string name="stop_voice">Berhenti</string>
+    <string name="no_explanation">There is no explanation of the material yet.</string>
+    <string name="no_examples">There are no example sentences yet.</string>
+
+    <string name="btn_manage_quiz">Kelola Soal Kuis</string>
+
+    <string-array name="roles_array">
+        <item>siswa</item>
+        <item>admin</item>
+    </string-array>
+
+    <string name="logo_fkom">Logo FKOM</string>
+    <string name="logo_smp">Logo SMP</string>
+    <string name="btn_data_siswa">DATA SISWA</string>
+    <string name="btn_logout">Logout</string>
+
+
+    <string name="tambah_siswa">Tambah Siswa</string>
+    <string name="judul_nis">NIS</string>
+    <string name="judul_nama">Nama</string>
+    <string name="judul_kelas">Kelas</string>
+    <string name="judul_aksi">Aksi</string>
+
+
+
+
+</resources>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:padding="16dp">
+
+  <!-- Tombol Back di kiri atas, posisi agak turun -->
+  <ImageButton
+      android:id="@+id/btnBack"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:background="@drawable/ic_back"
+      android:contentDescription="@string/back_button_desc"
+      android:layout_marginTop="24dp"
+      android:layout_marginStart="16dp"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+
+  <!-- Logo FKOM di kanan atas, posisi agak turun -->
+  <ImageView
+      android:id="@+id/logoFkom"
+      android:layout_width="48dp"
+      android:layout_height="48dp"
+      android:layout_marginTop="20dp"
+      android:layout_marginEnd="8dp"
+      android:src="@drawable/logo_fkom"
+      android:contentDescription="Logo FKOM"
+      app:layout_constraintTop_toTopOf="@id/btnBack"
+      app:layout_constraintBottom_toBottomOf="@id/btnBack"
+      app:layout_constraintEnd_toStartOf="@id/logoSmp" />
+
+  <!-- Logo SMP di kanan atas, posisi agak turun -->
+  <ImageView
+      android:id="@+id/logoSmp"
+      android:layout_width="48dp"
+      android:layout_height="48dp"
+      android:layout_marginTop="20dp"
+      android:layout_marginEnd="16dp"
+      android:src="@drawable/logo_smp1"
+      android:contentDescription="Logo SMP"
+      app:layout_constraintTop_toTopOf="@id/btnBack"
+      app:layout_constraintBottom_toBottomOf="@id/btnBack"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Divider garis bawah logo dan btnBack, full width, posisi ikut turun -->
+  <View
+      android:id="@+id/divider"
+      android:layout_width="0dp"
+      android:layout_height="3dp"
+      android:layout_marginTop="24dp"
+      android:background="#DDDDDD"
+      app:layout_constraintTop_toBottomOf="@id/btnBack"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Judul ABOUT, di bawah garis divider, posisi turun -->
+  <TextView
+      android:id="@+id/titleAbout"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:fontFamily="sans-serif-medium"
+      android:text="ABOUT"
+      android:textColor="#FFFFFF"
+      android:textSize="30sp"
+      android:textStyle="bold"
+      app:layout_constraintTop_toBottomOf="@id/divider"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Card View About, posisi turun -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/cardAbout"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:layout_marginBottom="16dp"
+      android:layout_marginHorizontal="32dp"
+      app:cardCornerRadius="20dp"
+      app:cardElevation="6dp"
+      app:layout_constraintTop_toBottomOf="@+id/titleAbout"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#009688"
+        android:padding="8dp">
+
+      <!-- Foto Profil -->
+      <ImageView
+          android:id="@+id/imgProfile"
+          android:layout_width="140dp"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:adjustViewBounds="true"
+          android:background="@drawable/yellow_border"
+          android:contentDescription="@string/profile_image"
+          android:scaleType="fitCenter"
+          android:src="@drawable/my_profile"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <!-- NIM -->
+      <TextView
+          android:id="@+id/txtNIM"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="@string/nim"
+          android:textColor="#FFD700"
+          android:textSize="18sp"
+          android:textStyle="bold"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/imgProfile" />
+
+      <!-- Nama -->
+      <TextView
+          android:id="@+id/txtNama"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="4dp"
+          android:text="@string/nama"
+          android:textColor="#FFFFFF"
+          android:textSize="16sp"
+          android:textStyle="bold"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/txtNIM" />
+
+      <!-- Kelas -->
+      <TextView
+          android:id="@+id/txtKelas"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="2dp"
+          android:text="@string/kelas"
+          android:textColor="#FFFFFF"
+          android:textSize="14sp"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/txtNama" />
+
+      <!-- Prodi -->
+      <TextView
+          android:id="@+id/txtProdi"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="6dp"
+          android:text="@string/prodi"
+          android:textColor="#FFFFFF"
+          android:textSize="14sp"
+          android:gravity="center"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/txtKelas" />
+
+      <!-- Tahun -->
+      <TextView
+          android:id="@+id/txtTahun"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="6dp"
+          android:layout_marginBottom="8dp"
+          android:text="@string/tahun"
+          android:textColor="#FFFFFF"
+          android:textSize="14sp"
+          android:textStyle="italic"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/txtProdi" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
